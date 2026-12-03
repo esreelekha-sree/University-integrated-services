@@ -113,7 +113,7 @@ University/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/sreelekha-sree/University-integrated-services.git
+   git clone https://github.com/esreelekha-sree/University-integrated-services.git
 Import the project into Eclipse as a Maven Project
 
 Configure Apache Tomcat in Eclipse
